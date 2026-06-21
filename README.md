@@ -1,4 +1,6 @@
   # 💾 ZX-Spectrum-BDI-TR-DOS-interface  
+  
+> [English](README.en.md) | [Русский](README.md)  
     
 Открытый проект (Open-Source) легендарного дискового интерфейса **Beta Disk Interface (BDI)** для оригинальных компьютеров **ZX Spectrum 48K / 128K** и их классических клонов.
 
